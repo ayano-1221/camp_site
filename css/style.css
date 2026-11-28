@@ -107,7 +107,7 @@ header li:nth-of-type(6):hover {
 /* fv
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
 #fv {
-  background-image: url(/images/fv_main.webp);
+  background-image: url(images/fv_main.webp);
   background-size: cover;
   height: 90vh;
 }
