@@ -28,6 +28,24 @@ main {
   background-color: var(--beige);
 }
 
+@media screen and (max-width: 768px) {
+  header {
+    height: 30vh;
+  }
+
+  .header_title {
+    margin: 2rem 0 0 1rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .header_title p {
+    font-size: 1rem;
+  }
+}
+
 /* 予約フォーム
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
 
@@ -181,7 +199,6 @@ main {
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  /* width: 300px; */
   padding: 1rem 2rem;
   border: none;
   border-radius: 6px;
@@ -189,7 +206,6 @@ main {
   color: var(--text);
   font-size: 1.3rem;
   font-family: inherit;
-  /* font-weight: bold; */
   cursor: pointer;
   transition: 0.3s;
 }
@@ -204,7 +220,7 @@ main {
 
 /* スマホ */
 
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 768px) {
   .reservation {
     padding: 3rem 0;
   }

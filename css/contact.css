@@ -28,6 +28,24 @@ main {
   background-color: var(--beige);
 }
 
+@media screen and (max-width: 768px) {
+  header {
+    height: 30vh;
+  }
+
+  .header_title {
+    margin: 2rem 0 0 1rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .header_title p {
+    font-size: 1rem;
+  }
+}
+
 /* フォーム 
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
 #contact {
@@ -97,4 +115,7 @@ input[type="submit"] {
 input[type="submit"]:hover {
   background-color: #6a5c50d0;
   transition: 0.3s;
+}
+
+@media screen and (max-width: 768px) {
 }

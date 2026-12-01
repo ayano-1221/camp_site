@@ -27,6 +27,23 @@ main {
   color: var(--textbrack);
   background-color: var(--beige);
 }
+@media screen and (max-width: 768px) {
+  header {
+    height: 30vh;
+  }
+
+  .header_title {
+    margin: 2rem 0 0 1rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .header_title p {
+    font-size: 1rem;
+  }
+}
 
 /* plan
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
@@ -96,6 +113,25 @@ h3 {
   gap: 0.5rem;
 }
 
+@media screen and (max-width: 768px) {
+  .plan_card {
+    flex-direction: column;
+  }
+
+  .plan_info {
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-bottom: 2rem;
+  }
+
+  .info_item {
+    margin-bottom: 0;
+  }
+
+  .info_item dt {
+    font-size: 14px;
+  }
+}
 /* guide
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
 .guide {
@@ -146,7 +182,7 @@ h3 {
 .check_table td,
 .cancel_table th,
 .cancel_table td {
-  padding: 12px 16px;
+  padding: 0.5rem;
   border: 1px solid #d8d2c9;
   text-align: center;
   font-weight: normal;
@@ -187,7 +223,34 @@ h3 {
   width: 70%;
 }
 
-/* お問い合わせ・予約エリア
+@media screen and (max-width: 768px) {
+  .guide .container {
+    margin-top: 2rem;
+  }
+  .guide_box {
+    flex-direction: column;
+    gap: 0;
+  }
+  .guide h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+  }
+
+  .guide h3 {
+    font-size: 1rem;
+    margin: 2rem 0 0.7rem 0;
+  }
+
+  .warning li {
+    margin-left: 1rem;
+  }
+
+  .cancel_table {
+    width: 100%;
+  }
+}
+
+/* 予約エリア
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
 
 #contact {
@@ -210,15 +273,9 @@ h3 {
   padding: 1.5rem;
   color: var(--text);
   font-size: 1.7rem;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
-/* お問い合わせ */
-.contact_actions a:first-child {
-  background-color: var(--brown);
-}
-
-/* ご予約 */
 .contact_actions a:last-child {
   background-color: var(--orange);
 }
@@ -230,4 +287,17 @@ h3 {
 .contact_actions a:hover {
   opacity: 0.8;
   transition: 0.3s;
+}
+
+@media screen and (max-width: 768px) {
+  #contact {
+    padding: 3rem 0;
+  }
+
+  .contact_actions a {
+    width: 12rem;
+    padding: 1rem;
+    color: var(--text);
+    font-size: 1.3rem;
+  }
 }
