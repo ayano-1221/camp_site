@@ -1,0 +1,242 @@
+/* header
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+
+header {
+  position: relative;
+  top: 0;
+  height: 25rem;
+  background-image: url(../images/hader_bgimg.webp);
+  background-size: cover;
+}
+
+.header_title {
+  margin: 5rem 0 0 5rem;
+  text-shadow: 1px 1px 6px rgba(22, 15, 0, 0.905);
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.header_title p {
+  font-size: 1.5rem;
+}
+
+main {
+  color: var(--textbrack);
+  background-color: var(--beige);
+}
+
+/* 予約フォーム
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+
+.reservation {
+  padding: 5rem 0;
+  background-color: var(--beige);
+}
+
+.reservation_form {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* 必須マーク */
+.required {
+  color: #c94b3c;
+  font-size: 0.85em;
+}
+
+/* 宿泊プラン */
+.reservation_plan {
+  margin-bottom: 2rem;
+}
+
+.reservation_plan h3,
+.reservation_info h3 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.plan_list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.plan_item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  border: 1px solid #ccc7bf;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.plan_item:has(input:checked) {
+  border: 2px solid var(--brown);
+  background-color: #f4ede3;
+}
+
+.plan_item input {
+  accent-color: var(--brown);
+}
+
+.plan_item img {
+  width: 100%;
+  height: 8rem;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.plan_name {
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* チェックイン・アウト日 */
+.reservation_date {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.date_item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.date_item label,
+.info_item label {
+  font-weight: bold;
+}
+
+.date_item input,
+.date_item select {
+  width: 100%;
+  background-color: #fff;
+  border: 1px solid #ccc7bf;
+  border-radius: 6px;
+  padding: 0.8rem;
+  color: #423b34;
+  font-family: inherit;
+}
+
+.date_item input:focus,
+.date_item select:focus,
+.info_item input:focus,
+.info_item textarea:focus {
+  outline: 2px solid var(--brown);
+}
+
+/* お客様情報 */
+.reservation_info {
+  padding-top: 2rem;
+  border-top: 1px solid #ccc7bf;
+}
+
+.reservation_info h3 {
+  margin-bottom: 1.5rem;
+}
+
+.info_item {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.info_item input,
+.info_item textarea {
+  width: 100%;
+  background-color: #fff;
+  border: 1px solid #ccc7bf;
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+}
+
+.info_item textarea {
+  min-height: 10rem;
+}
+
+.info_textarea {
+  align-items: start;
+}
+
+/* 予約確定ボタン */
+
+.reservation_submit {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.reservation_submit button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  /* width: 300px; */
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--orange);
+  color: var(--text);
+  font-size: 1.3rem;
+  font-family: inherit;
+  /* font-weight: bold; */
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reservation_submit button:hover {
+  opacity: 0.8;
+}
+
+.reservation_submit button span {
+  width: 2rem;
+}
+
+/* スマホ */
+
+@media screen and (max-width: 767px) {
+  .reservation {
+    padding: 3rem 0;
+  }
+
+  .plan_list {
+    gap: 0.5rem;
+  }
+
+  .plan_item {
+    padding: 0.4rem;
+  }
+
+  .plan_item img {
+    height: 75px;
+  }
+
+  .plan_name {
+    font-size: 0.75rem;
+  }
+
+  .reservation_date {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .info_item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .reservation_submit button {
+    width: 100%;
+    max-width: 300px;
+  }
+}

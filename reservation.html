@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>森ノ余白　キャンプ場</title>
+    <meta
+      name="description"
+      content="兵庫県丹波市のキャンプ場、森ノ余白。森の自然に包まれながら、ゆったりとした時間を過ごせる宿泊施設です。"
+    />
+    <link rel="stylesheet" href="css/ress.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/reservation.css" />
+
+    <!-- フォント -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" href="images/logo_favicon.png" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <h1>
+          <a href="index.html#top"
+            ><img src="images/logo_white.svg" alt=""
+          /></a>
+        </h1>
+        <nav>
+          <ul>
+            <li><a href="#news">お知らせ</a></li>
+            <li><a href="stay.html">宿泊プラン</a></li>
+            <li><a href="#gallery">ギャラリー</a></li>
+            <li><a href="#access">アクセス</a></li>
+            <li><a href="contact.html">お問い合わせ</a></li>
+            <li>
+              <a href="reservation.html"
+                ><span
+                  ><img
+                    src="images/calendar_icon.svg"
+                    alt="カレンダーアイコン" /></span
+                >宿泊予約</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="header_title">
+        <h2>ご予約ページ</h2>
+        <p>ご希望の宿泊プランをお選びいただき、ご予約へお進みください。</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="reservation">
+        <div class="container">
+          <form class="reservation_form">
+            <!-- 宿泊プラン -->
+            <div class="reservation_plan">
+              <h3>宿泊プラン <span class="required">*</span></h3>
+
+              <div class="plan_list">
+                <label class="plan_item">
+                  <img src="images/tent_site.webp" alt="テントサイト" />
+
+                  <div class="plan_select">
+                    <input type="radio" name="plan" value="tent" checked />
+                    <span class="plan_name">テントサイト</span>
+                  </div>
+                </label>
+
+                <label class="plan_item">
+                  <img src="images/cottage.webp" alt="コテージ" />
+                  <div class="plan_select">
+                    <input type="radio" name="plan" value="cottage" />
+                    <span class="plan_name">コテージ</span>
+                  </div>
+                </label>
+
+                <label class="plan_item">
+                  <img src="images/auto_camping.webp" alt="オートキャンプ" />
+                  <div class="plan_select">
+                    <input type="radio" name="plan" value="auto_camp" />
+                    <span class="plan_name">オートキャンプ</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- 宿泊日・人数 -->
+            <div class="reservation_date">
+              <div class="date_item">
+                <label for="checkin"
+                  >チェックイン日 <span class="required">*</span></label
+                >
+                <input type="date" id="checkin" name="checkin" required />
+              </div>
+
+              <div class="date_item">
+                <label for="checkout"
+                  >チェックアウト日 <span class="required">*</span></label
+                >
+                <input type="date" id="checkout" name="checkout" required />
+              </div>
+
+              <div class="date_item">
+                <label for="guest"
+                  >ご利用人数 <span class="required">*</span></label
+                >
+                <select id="guest" name="guest" required>
+                  <option value="" selected disabled>人数を選択</option>
+                  <option value="1">1名</option>
+                  <option value="2">2名</option>
+                  <option value="3">3名</option>
+                  <option value="4">4名</option>
+                  <option value="5">5名</option>
+                  <option value="6">6名</option>
+                  <option value="7">7名以上</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- お客様情報 -->
+            <div class="reservation_info">
+              <h3>お客様情報</h3>
+
+              <div class="info_item">
+                <label for="name">お名前 <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="例）山田 太郎"
+                  required
+                />
+              </div>
+
+              <div class="info_item">
+                <label for="email"
+                  >メールアドレス <span class="required">*</span></label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="例）example@example.com"
+                  required
+                />
+              </div>
+
+              <div class="info_item">
+                <label for="tel"
+                  >電話番号 <span class="required">*</span></label
+                >
+                <input
+                  type="tel"
+                  id="tel"
+                  name="tel"
+                  placeholder="例）090-1234-5678"
+                  required
+                />
+              </div>
+
+              <div class="info_item info_textarea">
+                <label for="message">備考（任意）</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="ご質問やご要望があればご入力ください。"
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- 確認ボタン -->
+            <div class="reservation_submit">
+              <button type="submit">
+                ご予約を確定する
+                <span><img src="images/arrow_icon.svg" alt="矢印" /></span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer_logo">
+          <a href="#">
+            <img src="images/logo_blown.svg" alt="森ノ余白" />
+          </a>
+        </div>
+
+        <nav class="footer_nav">
+          <ul>
+            <li><a href="#stay">宿泊プラン</a></li>
+            <li><a href="#gallery">ギャラリー</a></li>
+            <li><a href="#access">アクセス</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p><small>&copy; 2026 森ノ余白キャンプ場</small></p>
+    </footer>
+  </body>
+</html>

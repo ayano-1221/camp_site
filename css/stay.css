@@ -1,0 +1,233 @@
+/* header
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+
+header {
+  position: relative;
+  top: 0;
+  height: 25rem;
+  background-image: url(../images/hader_bgimg.webp);
+  background-size: cover;
+}
+
+.header_title {
+  margin: 5rem 0 0 5rem;
+  text-shadow: 1px 1px 6px rgba(22, 15, 0, 0.905);
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.header_title p {
+  font-size: 1.5rem;
+}
+
+main {
+  color: var(--textbrack);
+  background-color: var(--beige);
+}
+
+/* plan
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+
+.plan_card {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 5rem;
+}
+
+.plan_img {
+  flex: 1;
+}
+
+.plan_img img {
+  border-radius: 4px;
+}
+
+.plan_info {
+  display: flex;
+  gap: 1rem;
+}
+
+.plan_text {
+  flex-direction: column;
+  flex: 1;
+}
+
+h3 {
+  font-size: 2rem;
+  font-family: "Noto Serif JP", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  margin-bottom: 2rem;
+}
+
+.plan_text > p {
+  margin-bottom: 1.5rem;
+}
+
+.info_item {
+  background-color: var(--brown);
+  padding: 0.5rem 1.5rem;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+  border-radius: 4px;
+}
+
+.facilities_item {
+  background-color: #fff7e3;
+  border-radius: 4px;
+  margin-top: 0.2rem;
+  padding: 1rem;
+}
+
+.stay_icon {
+  filter: brightness(0) saturate(100%) invert(38%) sepia(10%) saturate(600%)
+    hue-rotate(350deg) brightness(90%) contrast(85%);
+  width: 4rem;
+}
+
+.plan_text h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* guide
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+.guide {
+  background-color: var(--brown);
+  color: var(--text);
+}
+
+.guide .container {
+  margin-top: 5rem;
+  padding: 3rem 0;
+}
+.guide h2 {
+  font-size: 2rem;
+}
+
+.guide h3 {
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 3rem 0 0.7rem 0;
+}
+
+.guide span img {
+  filter: brightness(0) invert(1);
+  width: 2rem;
+}
+
+.guide_box {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+/* チェックイン・アウト */
+.check {
+  flex: 1;
+}
+
+.check_table,
+.cancel_table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #d8d2c9;
+}
+
+.check_table th,
+.check_table td,
+.cancel_table th,
+.cancel_table td {
+  padding: 12px 16px;
+  border: 1px solid #d8d2c9;
+  text-align: center;
+  font-weight: normal;
+}
+
+.check_table th,
+.cancel_table th {
+  width: 50%;
+  background-color: #fffdf739;
+}
+
+/* レンタル */
+.rental {
+  flex: 1;
+}
+
+.rental p {
+  background-color: #fffdf739;
+  padding: 0.7rem 1rem;
+  border-radius: 6px;
+}
+
+.guide li {
+  margin-bottom: 0.5rem;
+}
+
+/* 注意事項 */
+.warning li {
+  margin-left: 2rem;
+}
+
+.warning ul li::marker {
+  font-size: 0.7rem;
+}
+
+/* キャンセルポリシー */
+.cancel_table {
+  width: 70%;
+}
+
+/* お問い合わせ・予約エリア
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+
+#contact {
+  background-color: var(--beige);
+  padding: 5rem 0;
+}
+
+.contact_actions {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+}
+
+.contact_actions a {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  width: 20rem;
+  padding: 1.5rem;
+  color: var(--text);
+  font-size: 1.7rem;
+  border-radius: 4px;
+}
+
+/* お問い合わせ */
+.contact_actions a:first-child {
+  background-color: var(--brown);
+}
+
+/* ご予約 */
+.contact_actions a:last-child {
+  background-color: var(--orange);
+}
+
+.contact_actions a img {
+  width: 2rem;
+  display: block;
+}
+.contact_actions a:hover {
+  opacity: 0.8;
+  transition: 0.3s;
+}
