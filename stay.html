@@ -1,337 +1,316 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>森ノ余白　キャンプ場</title>
-    <meta
-      name="description"
-      content="兵庫県丹波市のキャンプ場、森ノ余白。森の自然に包まれながら、ゆったりとした時間を過ごせる宿泊施設です。"
-    />
-    <link rel="stylesheet" href="css/ress.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/stay.css" />
 
-    <!-- フォント -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New&display=swap"
-      rel="stylesheet"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>森ノ余白　キャンプ場</title>
+  <meta
+    name="description"
+    content="兵庫県丹波市のキャンプ場、森ノ余白。森の自然に包まれながら、ゆったりとした時間を過ごせる宿泊施設です。" />
+  <link rel="stylesheet" href="css/ress.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/stay.css" />
+  <script type="module" src="js/script.js"></script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap"
-      rel="stylesheet"
-    />
 
-    <link rel="icon" href="images/logo_favicon.png" />
-  </head>
+  <!-- フォント -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New&display=swap"
+    rel="stylesheet" />
 
-  <body id="top">
-    <header>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="icon" href="images/logo_favicon.png" />
+</head>
+
+<body id="top">
+  <header>
+    <div class="container">
+      <h1>
+        <a href="index.html#top"><img src="images/logo_white.svg" alt="" /></a>
+      </h1>
+      <nav>
+        <ul>
+          <li><a href="index.html#news">お知らせ</a></li>
+          <li><a href="stay.html">宿泊プラン</a></li>
+          <li><a href="index.html#gallery">ギャラリー</a></li>
+          <li><a href="index.html#access">アクセス</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+          <li>
+            <a href="reservation.html"><span><img
+                  src="images/calendar_icon.svg"
+                  alt="カレンダーアイコン" /></span>宿泊予約</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="header_title">
+      <h2>宿泊プラン</h2>
+      <p>森の中で過ごす、3つの過ごし方。</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="plan">
+        <div class="plan_card">
+          <div class="plan_img">
+            <img src="images/tent_site.webp" alt="テントサイト" />
+          </div>
+          <div class="plan_text">
+            <h3>
+              <span class="stay_icon">
+                <img src="images/tent_icon.svg" alt="テントアイコン" /> </span>テントサイト
+            </h3>
+            <p>
+              木々に囲まれた開放的なテントサイト。<br />
+              風や鳥の声を感じながら、思い思いの時間を過ごせます。
+            </p>
+            <dl class="plan_info">
+              <div class="info_item">
+                <dt>定員</dt>
+                <dd>1～6名</dd>
+              </div>
+              <div class="info_item">
+                <dt>区画数</dt>
+                <dd>5区画</dd>
+              </div>
+              <div class="info_item">
+                <dt>料金</dt>
+                <dd>1泊 5,500円〜</dd>
+              </div>
+            </dl>
+
+            <div class="plan_facilities">
+              <h4>設備・備品</h4>
+              <div class="facilities_item">
+                <p>
+                  ベッド(2台)・寝具(4セット)・テーブル・チェア・調理器具・食器セット・炊事場・水道・共用トイレ・共用シャワー
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan_card">
+          <div class="plan_img">
+            <img src="images/cottage.webp" alt="コテージ" />
+          </div>
+          <div class="plan_text">
+            <h3>
+              <span class="stay_icon">
+                <img
+                  src="images/cottage_icon.svg"
+                  alt="コテージアイコン" /> </span>コテージ
+            </h3>
+            <p>
+              木のぬくもりに包まれたコテージで、<br />
+              天気を気にせず、ゆったりとした滞在を。
+            </p>
+            <dl class="plan_info">
+              <div class="info_item">
+                <dt>定員</dt>
+                <dd>2～7名</dd>
+              </div>
+              <div class="info_item">
+                <dt>区画数</dt>
+                <dd>3区画</dd>
+              </div>
+              <div class="info_item">
+                <dt>料金</dt>
+                <dd>1泊 8,500円〜</dd>
+              </div>
+            </dl>
+
+            <div class="plan_facilities">
+              <h4>設備・備品</h4>
+              <div class="facilities_item">
+                <p>
+                  ベッド(3台)・寝具(4セット)・トイレ・エアコン・室内テーブル・チェア・電源・Wi-Fi・冷蔵庫・電子レンジ・電気ケトル・IH調理器・調理器具・食器セット・シャワー・ドライヤー・歯ブラシ・シャンプー・ボディーソープ
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan_card">
+          <div class="plan_img">
+            <img src="images/auto_camping.webp" alt="オートキャンプ" />
+          </div>
+          <div class="plan_text">
+            <h3>
+              <span class="stay_icon">
+                <img
+                  src="images/auto_camping_icon.svg"
+                  alt="オートキャンプアイコン" /> </span>オートキャンプ
+            </h3>
+            <p>
+              車の乗り入れができる、広々とした区画サイト。<br />
+              荷物が多いキャンプでも、快適に過ごせます。
+            </p>
+            <dl class="plan_info">
+              <div class="info_item">
+                <dt>定員</dt>
+                <dd>1～8名</dd>
+              </div>
+              <div class="info_item">
+                <dt>区画数</dt>
+                <dd>8区画</dd>
+              </div>
+              <div class="info_item">
+                <dt>料金</dt>
+                <dd>1泊 4,500円〜</dd>
+              </div>
+            </dl>
+            <div class="plan_facilities">
+              <h4>設備・備品</h4>
+              <div class="facilities_item">
+                <p>
+                  車両乗り入れスペース・炊事場・水道・共用トイレ・共用シャワー
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="contact">
       <div class="container">
-        <h1>
-          <a href="index.html#top"
-            ><img src="images/logo_white.svg" alt=""
-          /></a>
-        </h1>
-        <nav>
+        <div class="contact_actions">
+          <a href="reservation.html">予約する<span><img src="images/arrow_icon.svg" alt="矢印" /></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide">
+      <div class="container">
+        <h2>ご利用案内</h2>
+
+        <div class="guide_box">
+          <div class="check">
+            <h3>
+              <span>
+                <img src="images/clock_icon.svg" alt="時計アイコン" /> </span>チェックイン・チェックアウト
+            </h3>
+            <table class="check_table">
+              <tr>
+                <th>チェックイン</th>
+                <td>15:00〜19:00</td>
+              </tr>
+              <tr>
+                <th>チェックアウト</th>
+                <td>11:00</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="rental">
+            <h3>
+              <span><img
+                  src="images/rental_icon.svg"
+                  alt="レンタルアイコン" /> </span>レンタル
+            </h3>
+            <p>
+              テント・タープ・寝袋（シュラフ）・キャンプマット・テーブル・チェア・BBQコンロ・焚き火台・LEDランタン・調理器具セット
+            </p>
+          </div>
+        </div>
+
+        <div class="warning">
+          <h3>
+            <span><img
+                src="images/warning_icon.svg"
+                alt="注意事項アイコン" /></span>注意事項
+          </h3>
           <ul>
-            <li><a href="index.html#news">お知らせ</a></li>
-            <li><a href="stay.html">宿泊プラン</a></li>
-            <li><a href="index.html#gallery">ギャラリー</a></li>
-            <li><a href="index.html#access">アクセス</a></li>
-            <li><a href="contact.html">お問い合わせ</a></li>
             <li>
-              <a href="reservation.html"
-                ><span
-                  ><img
-                    src="images/calendar_icon.svg"
-                    alt="カレンダーアイコン" /></span
-                >宿泊予約</a
-              >
+              22時以降は消灯時間です。周囲のお客様に配慮し、静かにお過ごしください。
+            </li>
+            <li>
+              大きな声での会話や大音量での音楽・動画の再生はお控えください。
+            </li>
+            <li>
+              焚き火やBBQの際は、必ず指定の器具をご使用ください。直火は禁止です。
+            </li>
+            <li>
+              火を使用する際は、火元から目を離さず、使用後は完全に消火してください。
+            </li>
+            <li>
+              ゴミは指定の方法で分別し、所定の場所へ捨ててください。場内に放置しないようお願いいたします。
+            </li>
+            <li>
+              植物や樹木を傷つけたり、動植物を持ち帰ったりしないようお願いいたします。
+            </li>
+            <li>
+              場内では徐行運転をお願いいたします。夜間の車両移動やアイドリングはお控えください。
+            </li>
+            <li>
+              ペット同伴の際はリードを着用し、排泄物は飼い主様が責任を持って処理してください。
+            </li>
+            <li>
+              共用設備は譲り合ってご利用ください。使用後は清掃し、きれいな状態を保つようお願いいたします。
+            </li>
+            <li>
+              貴重品は各自で管理してください。また、立入禁止区域には入らず、自然環境の中で安全にお過ごしください。
             </li>
           </ul>
-        </nav>
-      </div>
-      <div class="header_title">
-        <h2>宿泊プラン</h2>
-        <p>森の中で過ごす、3つの過ごし方。</p>
-      </div>
-    </header>
-
-    <main>
-      <div class="container">
-        <section class="plan">
-          <div class="plan_card">
-            <div class="plan_img">
-              <img src="images/tent_site.webp" alt="テントサイト" />
-            </div>
-            <div class="plan_text">
-              <h3>
-                <span class="stay_icon">
-                  <img src="images/tent_icon.svg" alt="テントアイコン" /> </span
-                >テントサイト
-              </h3>
-              <p>
-                木々に囲まれた開放的なテントサイト。<br />
-                風や鳥の声を感じながら、思い思いの時間を過ごせます。
-              </p>
-              <dl class="plan_info">
-                <div class="info_item">
-                  <dt>定員</dt>
-                  <dd>1～6名</dd>
-                </div>
-                <div class="info_item">
-                  <dt>区画数</dt>
-                  <dd>5区画</dd>
-                </div>
-                <div class="info_item">
-                  <dt>料金</dt>
-                  <dd>1泊 5,500円〜</dd>
-                </div>
-              </dl>
-
-              <div class="plan_facilities">
-                <h4>設備・備品</h4>
-                <div class="facilities_item">
-                  <p>
-                    ベッド(2台)・寝具(4セット)・テーブル・チェア・調理器具・食器セット・炊事場・水道・共用トイレ・共用シャワー
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="plan_card">
-            <div class="plan_img">
-              <img src="images/cottage.webp" alt="コテージ" />
-            </div>
-            <div class="plan_text">
-              <h3>
-                <span class="stay_icon">
-                  <img
-                    src="images/cottage_icon.svg"
-                    alt="コテージアイコン"
-                  /> </span
-                >コテージ
-              </h3>
-              <p>
-                木のぬくもりに包まれたコテージで、<br />
-                天気を気にせず、ゆったりとした滞在を。
-              </p>
-              <dl class="plan_info">
-                <div class="info_item">
-                  <dt>定員</dt>
-                  <dd>2～7名</dd>
-                </div>
-                <div class="info_item">
-                  <dt>区画数</dt>
-                  <dd>3区画</dd>
-                </div>
-                <div class="info_item">
-                  <dt>料金</dt>
-                  <dd>1泊 8,500円〜</dd>
-                </div>
-              </dl>
-
-              <div class="plan_facilities">
-                <h4>設備・備品</h4>
-                <div class="facilities_item">
-                  <p>
-                    ベッド(3台)・寝具(4セット)・トイレ・エアコン・室内テーブル・チェア・電源・Wi-Fi・冷蔵庫・電子レンジ・電気ケトル・IH調理器・調理器具・食器セット・シャワー・ドライヤー・歯ブラシ・シャンプー・ボディーソープ
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="plan_card">
-            <div class="plan_img">
-              <img src="images/auto_camping.webp" alt="オートキャンプ" />
-            </div>
-            <div class="plan_text">
-              <h3>
-                <span class="stay_icon">
-                  <img
-                    src="images/auto_camping_icon.svg"
-                    alt="オートキャンプアイコン"
-                  /> </span
-                >オートキャンプ
-              </h3>
-              <p>
-                車の乗り入れができる、広々とした区画サイト。<br />
-                荷物が多いキャンプでも、快適に過ごせます。
-              </p>
-              <dl class="plan_info">
-                <div class="info_item">
-                  <dt>定員</dt>
-                  <dd>1～8名</dd>
-                </div>
-                <div class="info_item">
-                  <dt>区画数</dt>
-                  <dd>8区画</dd>
-                </div>
-                <div class="info_item">
-                  <dt>料金</dt>
-                  <dd>1泊 4,500円〜</dd>
-                </div>
-              </dl>
-              <div class="plan_facilities">
-                <h4>設備・備品</h4>
-                <div class="facilities_item">
-                  <p>
-                    車両乗り入れスペース・炊事場・水道・共用トイレ・共用シャワー
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-
-      <section id="contact">
-        <div class="container">
-          <div class="contact_actions">
-            <a href="reservation.html"
-              >予約する<span
-                ><img src="images/arrow_icon.svg" alt="矢印" /></span
-            ></a>
-          </div>
-        </div>
-      </section>
-
-      <section class="guide">
-        <div class="container">
-          <h2>ご利用案内</h2>
-
-          <div class="guide_box">
-            <div class="check">
-              <h3>
-                <span>
-                  <img src="images/clock_icon.svg" alt="時計アイコン" /> </span
-                >チェックイン・チェックアウト
-              </h3>
-              <table class="check_table">
-                <tr>
-                  <th>チェックイン</th>
-                  <td>15:00〜19:00</td>
-                </tr>
-                <tr>
-                  <th>チェックアウト</th>
-                  <td>11:00</td>
-                </tr>
-              </table>
-            </div>
-
-            <div class="rental">
-              <h3>
-                <span
-                  ><img
-                    src="images/rental_icon.svg"
-                    alt="レンタルアイコン"
-                  /> </span
-                >レンタル
-              </h3>
-              <p>
-                テント・タープ・寝袋（シュラフ）・キャンプマット・テーブル・チェア・BBQコンロ・焚き火台・LEDランタン・調理器具セット
-              </p>
-            </div>
-          </div>
-
-          <div class="warning">
-            <h3>
-              <span
-                ><img
-                  src="images/warning_icon.svg"
-                  alt="注意事項アイコン" /></span
-              >注意事項
-            </h3>
-            <ul>
-              <li>
-                22時以降は消灯時間です。周囲のお客様に配慮し、静かにお過ごしください。
-              </li>
-              <li>
-                大きな声での会話や大音量での音楽・動画の再生はお控えください。
-              </li>
-              <li>
-                焚き火やBBQの際は、必ず指定の器具をご使用ください。直火は禁止です。
-              </li>
-              <li>
-                火を使用する際は、火元から目を離さず、使用後は完全に消火してください。
-              </li>
-              <li>
-                ゴミは指定の方法で分別し、所定の場所へ捨ててください。場内に放置しないようお願いいたします。
-              </li>
-              <li>
-                植物や樹木を傷つけたり、動植物を持ち帰ったりしないようお願いいたします。
-              </li>
-              <li>
-                場内では徐行運転をお願いいたします。夜間の車両移動やアイドリングはお控えください。
-              </li>
-              <li>
-                ペット同伴の際はリードを着用し、排泄物は飼い主様が責任を持って処理してください。
-              </li>
-              <li>
-                共用設備は譲り合ってご利用ください。使用後は清掃し、きれいな状態を保つようお願いいたします。
-              </li>
-              <li>
-                貴重品は各自で管理してください。また、立入禁止区域には入らず、自然環境の中で安全にお過ごしください。
-              </li>
-            </ul>
-          </div>
-
-          <h3>
-            <span
-              ><img
-                src="images/cancel_icon.svg"
-                alt="キャンセルアイコン" /></span
-            >キャンセルポリシー
-          </h3>
-          <table class="cancel_table">
-            <tr>
-              <th>7日前まで</th>
-              <td>無料</td>
-            </tr>
-            <tr>
-              <th>6〜3日前</th>
-              <td>宿泊料の30%</td>
-            </tr>
-            <tr>
-              <th>2〜1日前</th>
-              <td>宿泊料の60%</td>
-            </tr>
-            <tr>
-              <th>当日</th>
-              <td>宿泊料の100%</td>
-            </tr>
-          </table>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="container">
-        <div class="footer_logo">
-          <a href="#">
-            <img src="images/logo_blown.svg" alt="森ノ余白" />
-          </a>
         </div>
 
-        <nav class="footer_nav">
-          <ul>
-            <li><a href="stay.html">宿泊プラン</a></li>
-            <li><a href="#gallery">ギャラリー</a></li>
-            <li><a href="#access">アクセス</a></li>
-            <li><a href="contact.html">お問い合わせ</a></li>
-          </ul>
-        </nav>
+        <h3>
+          <span><img
+              src="images/cancel_icon.svg"
+              alt="キャンセルアイコン" /></span>キャンセルポリシー
+        </h3>
+        <table class="cancel_table">
+          <tr>
+            <th>7日前まで</th>
+            <td>無料</td>
+          </tr>
+          <tr>
+            <th>6〜3日前</th>
+            <td>宿泊料の30%</td>
+          </tr>
+          <tr>
+            <th>2〜1日前</th>
+            <td>宿泊料の60%</td>
+          </tr>
+          <tr>
+            <th>当日</th>
+            <td>宿泊料の100%</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer_logo">
+        <a href="#">
+          <img src="images/logo_blown.svg" alt="森ノ余白" />
+        </a>
       </div>
 
-      <p><small>&copy; 2026 森ノ余白キャンプ場</small></p>
-    </footer>
-  </body>
+      <nav class="footer_nav">
+        <ul>
+          <li><a href="stay.html">宿泊プラン</a></li>
+          <li><a href="#gallery">ギャラリー</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <p><small>&copy; 2026 森ノ余白キャンプ場</small></p>
+  </footer>
+</body>
+
 </html>

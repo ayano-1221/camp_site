@@ -89,7 +89,7 @@
 
 .news_list {
   display: grid;
-  grid-template-columns: 10rem 1fr;
+  grid-template-columns: 6rem 1fr;
   width: fit-content;
   margin: 0 auto;
 }
@@ -268,12 +268,20 @@
   margin-top: 4rem;
 }
 
+.access_info a {
+  color: inherit;
+  text-decoration: none;
+}
+
 .access_info dl {
   display: grid;
   grid-template-columns: 10rem 1fr;
   gap: 1rem;
   margin-top: 1.5rem;
   line-height: 2rem;
+}
+.access_info dd {
+  text-decoration: none;
 }
 
 .access_map {
@@ -369,3 +377,6 @@
     font-size: 1.2rem;
   }
 }
+
+
+
