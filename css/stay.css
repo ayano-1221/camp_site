@@ -7,6 +7,7 @@ header {
   height: 25rem;
   background-image: url(../images/hader_bgimg.webp);
   background-size: cover;
+  padding-top: 1rem;
 }
 
 .header_title {
@@ -88,7 +89,7 @@ h3 {
 
 .info_item {
   background-color: var(--brown);
-  padding: 0.5rem 1.5rem;
+  padding: 0.5rem 1rem;
   color: var(--text);
   margin-bottom: 1.5rem;
   border-radius: 4px;

@@ -7,6 +7,7 @@ header {
   height: 25rem;
   background-image: url(../images/hader_bgimg.webp);
   background-size: cover;
+  padding-top: 1rem;
 }
 
 .header_title {

@@ -167,7 +167,9 @@
 
 .plan-card > a {
   position: relative;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 
 .plan-card > a::after {
@@ -178,7 +180,7 @@
   pointer-events: none;
 }
 
-.plan-card > a:hover::after {
+.plan-card > :hover::after {
   background-color: rgba(255, 255, 255, 0.25);
 }
 
