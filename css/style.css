@@ -45,6 +45,10 @@ h2 {
   font-weight: 600;
   font-style: normal;
 }
+
+html {
+  scroll-behavior: smooth;
+}
 /* header
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
 header {
@@ -225,6 +229,39 @@ footer > p {
   padding: 1rem 0;
   font-size: 0.8rem;
   margin: 0;
+}
+
+/* ページトップボタン */
+
+.page_top {
+  background-color: #ffffff7c;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 2px solid var(--green);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+  position: fixed;
+  right: 2rem;
+  bottom: 2rem;
+  z-index: 100;
+}
+
+.page_top::before {
+  content: "";
+  position: absolute;
+  top: 43%;
+  width: 1rem;
+  height: 1rem;
+  border-top: 2px solid var(--green);
+  border-right: 2px solid var(--green);
+  transform: rotate(-45deg);
+}
+
+.page_top:hover {
+  background-color: #fff;
 }
 
 @media screen and (max-width: 768px) {
