@@ -103,98 +103,77 @@ header li:nth-of-type(6):hover {
   color: var(--text);
 }
 
-@media screen and (max-width: 768px) {
-header img {
-  width:6rem;
-}
-}
-
 /* ハンバーガーメニュー */
-.menu_button {
+.menu_btn {
   display: none;
+  width: 3rem;
+  height: 3rem;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+.menu_btn span {
+  display: block;
+  width: 2.5rem;
+  height: 0.1rem;
+  background-color: var(--text);
+  transition: transform 0.3s;
+  opacity: 0.3s;
 }
 
 @media screen and (max-width: 768px) {
+  header img {
+    width: 6rem;
+  }
+
+  /* 
+を追加すると、ナビゲーションの位置を .container 基準にできる。
+
+結論：
+- .container を基準にメニューを配置したい → 追加する
+- 今の位置で問題なく、意図した位置に表示されている → なくてもよい */
   header .container {
     position: relative;
   }
-
-  .menu_button {
+  .menu_btn {
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 2rem;
-    height: 1.5rem;
-    padding: 0;
-    border: none;
-    background: transparent;
-    cursor: pointer;
-
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    z-index: 100;
   }
 
-  .menu_button span {
-    display: block;
-    width: 100%;
-    height: 2px;
-    background-color: #fff;
-    transition: 0.3s;
-  }
-
-  /* 1本目の線 */
-.menu_button span:nth-child(1) {
-  transition: 0.3s;
-}
-
-/* 2本目の線 */
-.menu_button span:nth-child(2) {
-  transition: 0.3s;
-}
-
-/* 3本目の線 */
-.menu_button span:nth-child(3) {
-  transition: 0.3s;
-}
-
-/* メニューを開いたとき */
-.menu_button.is-open span:nth-child(1) {
-  transform: translateY(11px) rotate(45deg);
-}
-
-.menu_button.is-open span:nth-child(2) {
-  opacity: 0;
-}
-
-.menu_button.is-open span:nth-child(3) {
-  transform: translateY(-11px) rotate(-45deg);
-}
-
-
-  /* メニューを閉じた状態 */
-  .site_nav {
+  .header_nav {
     display: none;
     position: absolute;
     top: 100%;
     right: 0;
     width: 100%;
-    padding: 2rem 1rem;
-    background-color: var(--green);
-    z-index: 99;
+    z-index: 1001;
+    background-color: #0f3a1cea;
+    padding: 2rem 0;
   }
 
-  /* メニューを開いた状態 */
-  .site_nav.is-open {
+  .header_nav.isOpen {
     display: block;
   }
 
-  .site_nav ul {
+  .header_nav ul {
     display: flex;
     flex-direction: column;
-    /* align-items: center; */
+    align-items: center;
     gap: 2rem;
+  }
+
+  .menu_btn.isOpen span:nth-child(1) {
+    transform: translateY(0.8rem) rotate(45deg);
+  }
+
+  .menu_btn.isOpen span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu_btn.isOpen span:nth-child(3) {
+    transform: translateY(-0.8rem) rotate(-45deg);
   }
 }
 

@@ -34,20 +34,75 @@ main {
   }
 
   .header_title {
-    margin: 2rem 0 0 1rem;
+    margin: 1.5rem 0 0 1rem;
   }
   h2 {
     font-size: 1.5rem;
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem;
   }
 
   .header_title p {
-    font-size: 1rem;
+    font-size: 0.9rem;
   }
 }
 
 /* plan
 ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ */
+
+/* スライド */
+.slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.slider_track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slider_track img {
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* 矢印 */
+.slider_prev,
+.slider_next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.703);
+  color: var(--text);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.slider_prev {
+  left: 0.5rem;
+}
+
+.slider_next {
+  right: 0.5rem;
+}
+
+.slider_prev img {
+  transform: rotate(180deg);
+}
+
+.slider_prev img,
+.slider_next img {
+  filter: brightness(0) saturate(100%) invert(38%) sepia(10%) saturate(600%)
+    hue-rotate(350deg) brightness(90%) contrast(85%);
+}
+
+/* ↑スライド */
 
 .plan_card {
   display: flex;

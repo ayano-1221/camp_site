@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/ress.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/top.css" />
+    <script type="module" src="js/script.js"></script>
 
     <!-- フォント -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,9 +34,17 @@
     <header>
       <div class="container">
         <h1>
-          <a href="#top"><img src="images/logo_white.svg" alt="" /></a>
+          <a href="#top"
+            ><img src="images/logo_white.svg" alt="森ノ余白ロゴ"
+          /></a>
         </h1>
-        <nav>
+        <button class="menu_btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="header_nav" id="header_nav">
           <ul>
             <li><a href="#news">お知らせ</a></li>
             <li><a href="stay.html">宿泊プラン</a></li>
@@ -120,7 +129,7 @@
 
           <div class="stay_item">
             <article class="plan-card">
-              <a href="stay.html">
+              <a href="stay.html#tent">
                 <img src="images/tent_site.webp" alt="テント" />
 
                 <div class="stay_box">
@@ -136,7 +145,7 @@
             </article>
 
             <article class="plan-card">
-              <a href="stay.html">
+              <a href="stay.html#cottage">
                 <img src="images/cottage.webp" alt="コテージ" />
                 <div class="stay_box">
                   <div class="stay_icon">
@@ -152,7 +161,7 @@
             </article>
 
             <article class="plan-card">
-              <a href="stay.html">
+              <a href="stay.html#auto_camp">
                 <img src="images/auto_camping.webp" alt="オートキャンプ" />
                 <div class="stay_box">
                   <div class="stay_icon">

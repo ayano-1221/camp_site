@@ -89,7 +89,7 @@
 
 .news_list {
   display: grid;
-  grid-template-columns: 10rem 1fr;
+  grid-template-columns: 7rem 1fr;
   width: fit-content;
   margin: 0 auto;
 }
@@ -106,6 +106,10 @@
   }
   #news dt {
     align-self: end;
+  }
+
+  .news_list {
+    grid-template-columns: 6rem 1fr;
   }
 }
 
