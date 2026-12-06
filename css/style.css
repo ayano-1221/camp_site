@@ -124,8 +124,9 @@ header li:nth-of-type(6):hover {
   width: 2.5rem;
   height: 0.1rem;
   background-color: var(--text);
-  transition: transform 0.3s;
-  opacity: 0.3s;
+  transition:
+    transform 0.3s,
+    opacity 0.3s;
 }
 
 @media screen and (max-width: 768px) {
@@ -133,12 +134,6 @@ header li:nth-of-type(6):hover {
     width: 6rem;
   }
 
-  /* 
-を追加すると、ナビゲーションの位置を .container 基準にできる。
-
-結論：
-- .container を基準にメニューを配置したい → 追加する
-- 今の位置で問題なく、意図した位置に表示されている → なくてもよい */
   header .container {
     position: relative;
   }
